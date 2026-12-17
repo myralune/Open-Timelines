@@ -1,0 +1,28 @@
+{
+  "name": "OpenTimelines",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "OpenTimelines": {
+        "$properties": {
+          "ExplorerIconContent": {
+            "Content": "None"
+          },
+          "SerializedOverrides": {
+            "BinaryString": ""
+          }
+        },
+        "$path": "src/OpenTimelines"
+      },
+      "$properties": {
+        "SerializedOverrides": {
+          "BinaryString": ""
+        }
+      },
+      "$attributes": {
+        "Emitter2D_Version": 1.26
+      }
+    }
+  }
+}
